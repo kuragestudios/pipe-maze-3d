@@ -51,6 +51,25 @@ const og = new URL(`${base}images/og.jpg`, Astro.site);
         operatingSystem: 'Web, Android',
         author: { '@type': 'Organization', name: 'Kurage Studios', url: 'https://kuragestudios.github.io/' },
         publisher: { '@type': 'Organization', name: 'Kurage Studios', url: 'https://kuragestudios.github.io/' },
+        sameAs: [
+          'https://kuragestudios.itch.io/pipe-maze-3d',
+          'https://play.google.com/store/apps/details?id=com.studiokurage.maze',
+          'https://kuragestudios.github.io/press-kit/pipe-maze-3d/',
+        ],
+        screenshot: [
+          new URL(`${base}images/carousel-solve.jpg`, Astro.site).toString(),
+          new URL(`${base}images/carousel-everyday.jpg`, Astro.site).toString(),
+          new URL(`${base}images/carousel-enjoy.jpg`, Astro.site).toString(),
+          new URL(`${base}images/carousel-train.jpg`, Astro.site).toString(),
+        ],
+        trailer: {
+          '@type': 'VideoObject',
+          name: 'Pipe Maze 3D — Official Trailer',
+          description,
+          thumbnailUrl: 'https://img.youtube.com/vi/ea3AvLVRcl8/hqdefault.jpg',
+          embedUrl: 'https://www.youtube.com/embed/ea3AvLVRcl8',
+          contentUrl: 'https://www.youtube.com/watch?v=ea3AvLVRcl8',
+        },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
       })} />
     )}

@@ -12,6 +12,7 @@ const hasGame = fs.existsSync(new URL('../../public/game/index.html', import.met
     <div class="bar">
       <a class="back" href={base} title="Back to the site">← Pipe Maze 3D</a>
       <span class="actions">
+        <a class="back" href="https://kuragestudios.github.io/#games" target="_blank" rel="noopener">More games</a>
         {hasGame && <button id="fs" type="button" title="Fullscreen">⛶</button>}
       </span>
     </div>
